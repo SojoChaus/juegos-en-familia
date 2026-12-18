@@ -1,0 +1,6 @@
+{
+  "name": "juegos-en-familia",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}

@@ -1,0 +1,38 @@
+/* El precio justo. Prefijo: precio- */
+.precio-count { color: var(--muted); font-weight: 700; }
+.precio-name { font-size: 1.7rem; text-align: center; }
+.precio-real { font-size: 2.6rem; font-weight: 800; text-align: center; line-height: 1.1; font-variant-numeric: tabular-nums; }
+
+/* Lista de preparación */
+.precio-product { display: grid; grid-template-columns: 1fr auto; gap: 0.5rem 0.8rem; align-items: center; }
+.precio-product > * { min-width: 0; }
+.precio-product strong { white-space: nowrap; }
+.precio-actions { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+
+/* Una apuesta por persona: nombre arriba; importe y «Ausente» debajo */
+.precio-bet { display: flex; flex-direction: column; gap: 0.3rem; background: var(--card); border: 1px solid var(--line); border-left: 10px solid var(--team); border-radius: 12px; padding: 0.6rem 0.7rem; }
+.precio-fields { display: grid; grid-template-columns: 1fr auto; gap: 0.5rem; }
+.precio-fields .input { min-width: 0; font-size: 1.2rem; font-weight: 700; }
+.precio-fields .input:disabled { opacity: 0.4; text-decoration: line-through; }
+.precio-away { font-size: 0.9rem; }
+.precio-away[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.precio-bet small { color: var(--muted); }
+.precio-bet small:empty { display: none; }
+.precio-bet small.precio-wrong { color: var(--bad); font-weight: 700; }
+
+/* Resultado */
+.precio-ranking { list-style: none; margin: 0; padding: 0.3rem 0.8rem; }
+.precio-ranking li { display: grid; grid-template-columns: 2.3rem 1fr auto; gap: 0.5rem; align-items: center; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.precio-ranking li:last-child { border-bottom: 0; }
+.precio-place { font-weight: 800; }
+.precio-who { display: flex; flex-direction: column; align-items: flex-start; gap: 0.2rem; min-width: 0; }
+.precio-who small { color: var(--muted); }
+.precio-points { font-size: 1.3rem; color: var(--muted); }
+.precio-top .precio-points { color: var(--ok); }
+
+/* Acción principal siempre a la vista */
+.precio-bar {
+  position: sticky; bottom: 0; z-index: 2; display: flex; flex-direction: column; gap: 0.4rem;
+  margin: 0 -1rem; padding: 0.6rem 1rem calc(0.6rem + env(safe-area-inset-bottom));
+  background: var(--bg); border-top: 1px solid var(--line);
+}

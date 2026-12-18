@@ -1,0 +1,8 @@
+/* Edición de refranes y palabras. */
+.contenido-list { padding: 0 1rem; }
+.contenido-list > :first-child { border-top: 0; }
+.contenido-list .person-row { padding: 0.5rem 0; }
+.contenido-tag { flex: none; max-width: 40%; text-align: right; }
+.contenido-gone { cursor: default; padding: 0.5rem 0; }
+.contenido-field.input { min-height: 4.5rem; }
+.contenido-error { color: var(--bad); font-weight: 700; }

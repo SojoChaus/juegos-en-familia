@@ -1,0 +1,37 @@
+/* Anécdota y 2 verdades, 1 mentira. Prefijo: votos- */
+.votos-count { color: var(--muted); font-weight: 700; }
+.votos-warning { background: var(--gold); border-radius: 12px; padding: 0.6rem 0.8rem; font-weight: 700; }
+textarea.votos-small { min-height: 5.5rem; }
+
+/* Lo que se lee en voz alta: más grande y respetando los saltos de línea */
+.votos-text { font-size: 1.25rem; white-space: pre-wrap; }
+ol.votos-phrases { margin: 0; padding-left: 2.4rem; display: grid; gap: 0.7rem; white-space: normal; }
+.votos-phrases li::marker { font-weight: 800; }
+.votos-lie { color: var(--bad); }
+.votos-true { color: var(--ok); }
+
+/* Estado de cada persona en la lista */
+.votos-status { flex: none; color: var(--muted); font-size: 0.9rem; font-weight: 700; }
+.votos-escrita { color: var(--ok); }
+.votos-medias { color: #8a4b00; }
+
+/* Personas para votar: dos columnas en el móvil, sin desbordar con nombres largos */
+.votos-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 0.5rem; }
+.votos-person {
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 0.15rem;
+  min-width: 0; min-height: 60px; padding: 0.45rem 0.6rem; text-align: left; font: inherit; line-height: 1.2;
+  background: #fff; color: var(--ink); border: 2px solid #8f8599; border-left: 10px solid var(--team); border-radius: 12px;
+  cursor: pointer; touch-action: manipulation; overflow-wrap: anywhere;
+}
+.votos-person small { color: var(--muted); font-size: 0.8rem; }
+.votos-person[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); border-left-color: var(--team); }
+.votos-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.votos-chips:empty { display: none; }
+.votos-author { text-align: center; font-size: 1.7rem; }
+
+/* Acción principal siempre a la vista */
+.votos-bar {
+  position: sticky; bottom: 0; z-index: 2; display: flex; flex-direction: column; gap: 0.4rem;
+  margin: 0 -1rem; padding: 0.6rem 1rem calc(0.6rem + env(safe-area-inset-bottom));
+  background: var(--bg); border-top: 1px solid var(--line);
+}

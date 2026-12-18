@@ -1,0 +1,6 @@
+/* Refranes: texto enorme para que se lea de lejos. */
+.refranes-text { font-size: clamp(1.5rem, 8vw, 2.6rem); line-height: 1.25; text-align: center; text-wrap: balance; padding: 1.4rem 1rem; }
+.refranes-name { font-size: 1.8rem; line-height: 1.3; }
+.refranes-end { color: var(--bad); }
+.refranes-marks { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+.refranes-marks .btn { min-height: 80px; padding: 0.4rem; }
